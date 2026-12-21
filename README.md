@@ -70,6 +70,12 @@ node tests/ui-tests.js        # the page in jsdom — 20 assertions
 node tests/page-smoke.js      # every local src/href resolves, nothing off-origin
 ```
 
+`node test-node.js` runs all 5 suites in one go and prints the total, which is the number this section states:
+
+```
+80 passed, 0 failed
+```
+
 Mutation-tested six ways on 26/11/2026. Five failed: settling deleting the entry (9 failures), the answer
 citing no date (3), the totals counting settled entries (2), a broken ledger starting empty (4), settled
 entries asked about as open (3). **One survived** — "it invents an answer when there is nothing" — because my
